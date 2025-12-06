@@ -15,6 +15,12 @@ const config: Config = {
           red: '#D40000',
           silver: '#C0C0C0',
         },
+        // Base system colors
+        border: 'hsl(var(--border))',
+        input: 'hsl(var(--input))',
+        ring: 'hsl(var(--ring))',
+        background: 'hsl(var(--background))',
+        foreground: 'hsl(var(--foreground))',
         // Extended color palette
         primary: {
           50: '#fef2f2',
@@ -28,6 +34,8 @@ const config: Config = {
           800: '#991b1b',
           900: '#7f1d1d',
           950: '#450a0a',
+          DEFAULT: 'hsl(var(--primary))',
+          foreground: 'hsl(var(--primary-foreground))',
         },
         secondary: {
           50: '#f9fafb',
@@ -41,6 +49,8 @@ const config: Config = {
           800: '#1f2937',
           900: '#111827',
           950: '#030712',
+          DEFAULT: 'hsl(var(--secondary))',
+          foreground: 'hsl(var(--secondary-foreground))',
         },
         neutral: {
           50: '#fafafa',
@@ -54,6 +64,27 @@ const config: Config = {
           800: '#262626',
           900: '#171717',
           950: '#000000', // Brand black
+        },
+        // Additional system colors
+        destructive: {
+          DEFAULT: 'hsl(var(--destructive))',
+          foreground: 'hsl(var(--destructive-foreground))',
+        },
+        muted: {
+          DEFAULT: 'hsl(var(--muted))',
+          foreground: 'hsl(var(--muted-foreground))',
+        },
+        accent: {
+          DEFAULT: 'hsl(var(--accent))',
+          foreground: 'hsl(var(--accent-foreground))',
+        },
+        popover: {
+          DEFAULT: 'hsl(var(--popover))',
+          foreground: 'hsl(var(--popover-foreground))',
+        },
+        card: {
+          DEFAULT: 'hsl(var(--card))',
+          foreground: 'hsl(var(--card-foreground))',
         },
       },
       fontFamily: {
@@ -136,4 +167,3 @@ const config: Config = {
 };
 
 export default config;
-
